@@ -11,7 +11,7 @@
 </div>
 
 <p align="center"><strong>Dylan Ospina · Full Stack Developer · Colombia</strong><br>
-Proyectos en producción, desarrollo web y experimentación con IA.</p>
+Desarrollo web · Proyectos y repositorios.</p>
 
 <p align="center">
   <picture>
@@ -29,17 +29,15 @@ Proyectos en producción, desarrollo web y experimentación con IA.</p>
   </picture>
 </p>
 
+**Nos fuimos de finca** es un proyecto privado en producción para un negocio de alquiler de fincas vacacionales. Antes del proyecto, el negocio gestionaba todo por WhatsApp: no tenía backend ni una plataforma web propia para darse a conocer.
+
+### Otros proyectos
+
 <p align="center">
-  <a href="https://github.com/SrDylanCol/MrRobot">
-    <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/mrrobot-dark.svg">
-    <img src="assets/panels-v1/mrrobot-light.svg" width="400" alt="MrRobot: Pentesting con IA y sistema RAG en construcción.">
-  </picture>
-  </a>
   <a href="https://github.com/SrDylanCol/Jobdevs">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/jobdevs-dark.svg">
-    <img src="assets/panels-v1/jobdevs-light.svg" width="400" alt="Jobdevs: Explorar repositorio en GitHub.">
+    <img src="assets/panels-v1/jobdevs-light.svg" width="400" alt="Jobdevs: Las empresas publican proyectos para aprendices y egresados del SENA, reciben postulaciones y revisan las entregas por hitos.">
   </picture>
   </a>
 </p>
@@ -48,16 +46,18 @@ Proyectos en producción, desarrollo web y experimentación con IA.</p>
   <a href="https://github.com/SrDylanCol/PPTMaps">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/pptmaps-dark.svg">
-    <img src="assets/panels-v1/pptmaps-light.svg" width="400" alt="PPTMaps: Explorar repositorio en GitHub.">
+    <img src="assets/panels-v1/pptmaps-light.svg" width="400" alt="PPTMaps: Reúne datos de movilidad, clima y reportes ciudadanos de Medellín en un mapa para consultar incidentes sin cruzar fuentes por separado.">
   </picture>
   </a>
   <a href="https://github.com/SrDylanCol/RestoOs">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/restoos-dark.svg">
-    <img src="assets/panels-v1/restoos-light.svg" width="400" alt="RestoOs: Explorar repositorio en GitHub.">
+    <img src="assets/panels-v1/restoos-light.svg" width="400" alt="RestoOs: Prototipo de escritorio para que restaurantes pequeños gestionen mesas, cobros e inventario en una sola aplicación local.">
   </picture>
   </a>
 </p>
+
+**Idea a futuro:** [MrRobot](https://github.com/SrDylanCol/MrRobot), una propuesta de pentesting con IA y RAG. El desarrollo todavía no comenzó.
 
 <p align="center">
   <picture>

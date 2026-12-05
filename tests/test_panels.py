@@ -46,7 +46,7 @@ class PanelTests(unittest.TestCase):
         parser = Images()
         parser.feed(readme)
         self.assertFalse(parser.stack)
-        for name in ("MrRobot", "Jobdevs", "PPTMaps", "RestoOs"):
+        for name in ("Jobdevs", "PPTMaps", "RestoOs"):
             self.assertIn(f"https://github.com/SrDylanCol/{name}", parser.links)
         self.assertIn("assets/banner-dark.v10.svg", readme)
         self.assertIn("finca-mobile-dark.svg", readme)
@@ -99,12 +99,12 @@ class PanelTests(unittest.TestCase):
                 private = ET.parse(out / f"finca-{theme}.svg")
                 text = " ".join(private.getroot().itertext())
                 self.assertIn("EN PRODUCCIÓN", text)
-                self.assertIn("Código fuente privado", text)
+                self.assertIn("WhatsApp", text)
                 robot = ET.parse(out / f"mrrobot-{theme}.svg")
                 text = " ".join(robot.getroot().itertext())
-                self.assertIn("EN CONSTRUCCIÓN", text)
+                self.assertIn("NO INICIADO", text)
                 self.assertIn("Pentesting con IA", text)
-                self.assertIn("Sistema RAG en desarrollo", text)
+                self.assertIn("Idea de sistema RAG", text)
                 for name in panels.NAMES:
                     root = ET.parse(out / f"{name}-{theme}.svg").getroot()
                     for node in root.findall(".//s:text", NS):

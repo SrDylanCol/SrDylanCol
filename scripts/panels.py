@@ -17,15 +17,15 @@ PALETTES = {
 }
 PROJECTS = (
     ("finca", "Nos fuimos de finca", "EN PRODUCCIÓN",
-     ("Proyecto real en producción.", "Código fuente privado."), "PRIVATE / PRODUCTION"),
-    ("mrrobot", "MrRobot", "EN CONSTRUCCIÓN",
-     ("Pentesting con IA", "Sistema RAG en desarrollo"), "AI / RAG"),
+     ("Alquiler de fincas para vacaciones.", "Antes, todo se gestionaba por WhatsApp."), "PRIVATE / PRODUCTION"),
+    ("mrrobot", "MrRobot", "NO INICIADO",
+     ("Pentesting con IA", "Idea de sistema RAG"), "AI / RAG"),
     ("jobdevs", "Jobdevs", "REPOSITORIO",
-     ("SrDylanCol / Jobdevs",), "SOURCE / 02"),
+     ("Empresas y talento SENA:", "postulaciones y entregas por hitos."), "SOURCE / 02"),
     ("pptmaps", "PPTMaps", "REPOSITORIO",
-     ("SrDylanCol / PPTMaps",), "SOURCE / 03"),
+     ("Movilidad en Medellín:", "datos y alertas en un solo mapa."), "SOURCE / 03"),
     ("restoos", "RestoOs", "REPOSITORIO",
-     ("SrDylanCol / RestoOs",), "SOURCE / 04"),
+     ("Prototipo para restaurantes:", "mesas, cobros e inventario local."), "SOURCE / 04"),
 )
 
 
@@ -90,11 +90,11 @@ def section(theme):
     body = text(28, 32, "01 / PROJECT EXPLORER", 11, "muted", letter_spacing=2)
     body += text(28, 70, "$ ls projects/", 27, "text", 700)
     body += text(28, 100, "Producción, experimentación y código.", 14, "muted")
-    body += text(758, 53, "05 PROJECTS", 16, "accent", 700)
+    body += text(758, 53, "04 PROYECTOS", 16, "accent", 700)
     body += text(758, 81, "SELECT / EXPLORE", 11, "muted")
     body += pulse(925, 29)
     return shell(960, 124, "Proyectos de Dylan Ospina",
-                 "Cinco proyectos. Selecciona una tarjeta para explorar su repositorio cuando sea público.",
+                 "Cuatro proyectos destacados. Selecciona una tarjeta para explorar su repositorio cuando sea público.",
                  body, theme)
 
 
