@@ -8,85 +8,42 @@
   </picture>
 </a>
 
-<br>
-
-<a href="https://github.com/MrDylanDev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=900&color=00C853&center=true&vCenter=true&width=900&lines=Dylan+Ospina+%E2%80%94+Full+Stack+Developer%3BPython+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+Node%3BDocker+%C2%B7+Linux+%C2%B7+Postgres" alt="Banner animado con perfil Full Stack">
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=MrDylanDev&style=flat&color=00c853&label=profile+views" alt="profile views">
-
 </div>
 
 ---
 
 ## `$ whoami`
 
-<p align="center">
-  <img src="assets/whoami.svg" width="960" alt="Terminal city-pop con el perfil de Dylan Ospina, Full Stack Developer">
-</p>
+Soy **Dylan Ospina**, desarrollador Full Stack de Colombia. Mi stack principal incluye Python, Django, FastAPI y Node.js.
 
-<br>
+Aquí encontrarás proyectos, trabajo en producción y lo que estoy construyendo con IA.
 
-<div align="center">
+## `$ ls projects/`
 
-## `$ cat tech-stack.yaml`
+### Nos fuimos de finca · En producción
 
-<table border="1" cellpadding="14" bgcolor="#17171c">
-  <thead>
-    <tr>
-      <th colspan="2" align="left"><code>MrDylanDev:~$ cat tech-stack.yaml</code></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top"><code>├─ ◉ frontend:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=js,html,css,react" alt="JavaScript, HTML, CSS y React"><br>
-        <sub><code>JavaScript · HTML · CSS · React</code></sub>
-      </td>
-      <td width="50%" valign="top"><code>├─ ⚙ backend:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs" alt="Python, Django, FastAPI y Node.js"><br>
-        <sub><code>Python · Django · FastAPI · Node.js</code></sub>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top"><code>├─ ▣ databases:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL y PostgreSQL"><br>
-        <sub><code>MySQL · PostgreSQL</code></sub>
-      </td>
-      <td valign="top"><code>├─ ☁ tools_devops:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=docker,git,githubactions,bash,linux" alt="Docker, Git, GitHub Actions, Bash y Linux"><br>
-        <sub><code>Docker · Git · GitHub Actions · Bash · Linux</code></sub>
-      </td>
-    </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="2"><code>status: building&nbsp;&nbsp;·&nbsp;&nbsp;environment: production</code></td>
-    </tr>
-  </tfoot>
-</table>
+Proyecto privado en producción. Código fuente no público.
 
-</div>
+### [MrRobot](https://github.com/SrDylanCol/MrRobot) · En construcción
+
+Proyecto de pentesting con IA y un sistema RAG, actualmente en desarrollo.
+
+### Más proyectos
+
+- [Jobdevs](https://github.com/SrDylanCol/Jobdevs)
+- [PPTMaps](https://github.com/SrDylanCol/PPTMaps)
+- [RestoOs](https://github.com/SrDylanCol/RestoOs)
 
 ---
 
-## `$ kubectl get signals --all-namespaces`
+## `$ cat tech-stack.yaml`
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
-    <img src="assets/radar-light.svg" width="390" alt="Radar de habilidades Fullstack">
-  </picture>&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
-    <img src="assets/radar-langs-light.svg" width="370" alt="Radar de lenguajes GitHub">
-  </picture>
-</p>
-
-<p align="center"><sub><code>signals: fullstack_skill_radar · language_stack_radar · status: healthy</code></sub></p>
+| Área | Tecnologías |
+| --- | --- |
+| Backend | Python · Django · FastAPI · Node.js |
+| Frontend | JavaScript · HTML · CSS · React |
+| Bases de datos | PostgreSQL · MySQL |
+| Herramientas e infraestructura | Docker · Linux · Git · GitHub Actions · Bash |
 
 ---
 
