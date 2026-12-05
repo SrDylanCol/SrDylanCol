@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="126"
+viewBox="0 0 960 126" role="img" aria-labelledby="title desc">
+<title id="title">Contacto de Dylan Ospina</title>
+<desc id="desc">Canales de contacto: GitHub, Discord y correo electrónico. Enlaces debajo del panel.</desc>
+<defs>
+  <linearGradient id="surface" x2="1" y2="1">
+    <stop stop-color="#04120A"/><stop offset="1" stop-color="#020604"/>
+  </linearGradient>
+  <linearGradient id="beam"><stop stop-color="#00FF41" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#00FF41" stop-opacity="0.6"/>
+    <stop offset="1" stop-color="#00FF41" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#16452A" stroke-opacity="0.3"/>
+  </pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="958" height="124" rx="14"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'DejaVu Sans Mono', 'Liberation Mono', Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+</style>
+<g clip-path="url(#bounds)">
+  <rect width="960" height="126" fill="url(#surface)"/>
+  <rect width="960" height="126" fill="url(#grid)"/>
+  <rect x="0" y="0" width="960" height="3" fill="#00FF41" opacity="0.55"/>
+  <rect class="motion" width="180" height="3" fill="url(#beam)">
+    <animate attributeName="x" values="-180;960" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <text x="28" y="33" font-size="11" font-weight="400" fill="#91B39D" letter-spacing="2">03 / OPEN A CHANNEL</text><text x="28" y="74" font-size="27" font-weight="700" fill="#D6FFE0" >$ connect --socials</text><text x="28" y="103" font-size="14" font-weight="400" fill="#91B39D" >GitHub / Discord / Email</text><text x="685" y="62" font-size="15" font-weight="700" fill="#00FF41" >COLOMBIA / UTC-5</text><circle cx="925" cy="29" r="3" fill="#00FF41"/><circle class="motion" cx="925" cy="29" r="6" fill="none" stroke="#00FF41" opacity="0.4"><animate attributeName="r" values="4;11" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0" dur="3s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="1" y="1" width="958" height="124" rx="14" fill="none" stroke="#16452A"/>
+</svg>

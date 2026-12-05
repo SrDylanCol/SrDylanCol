@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240"
+viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">Nos fuimos de finca</title>
+<desc id="desc">EN PRODUCCIÓN · Proyecto real en producción. · Código fuente privado.</desc>
+<defs>
+  <linearGradient id="surface" x2="1" y2="1">
+    <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F0FDF4"/>
+  </linearGradient>
+  <linearGradient id="beam"><stop stop-color="#15803D" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#15803D" stop-opacity="0.6"/>
+    <stop offset="1" stop-color="#15803D" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#A4CDB0" stroke-opacity="0.3"/>
+  </pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="958" height="238" rx="14"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'DejaVu Sans Mono', 'Liberation Mono', Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+</style>
+<g clip-path="url(#bounds)">
+  <rect width="960" height="240" fill="url(#surface)"/>
+  <rect width="960" height="240" fill="url(#grid)"/>
+  <rect x="0" y="0" width="960" height="3" fill="#15803D" opacity="0.55"/>
+  <rect class="motion" width="180" height="3" fill="url(#beam)">
+    <animate attributeName="x" values="-180;960" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <text x="26" y="31" font-size="11" font-weight="400" fill="#42654C" letter-spacing="2">PROJECT / 00</text><circle cx="932" cy="27" r="3" fill="#15803D"/><circle class="motion" cx="932" cy="27" r="6" fill="none" stroke="#15803D" opacity="0.4"><animate attributeName="r" values="4;11" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0" dur="3s" repeatCount="indefinite"/></circle><text x="26" y="81" font-size="32" font-weight="700" fill="#052E16" >Nos fuimos de finca</text><path d="M26 101H934" stroke="#A4CDB0"/><text x="26" y="128" font-size="11" font-weight="700" fill="#15803D" letter-spacing="1.5">EN PRODUCCIÓN</text><text x="26" y="158" font-size="14" font-weight="400" fill="#42654C" >Proyecto real en producción.</text><text x="26" y="181" font-size="14" font-weight="400" fill="#42654C" >Código fuente privado.</text><path d="M26 187H934" stroke="#A4CDB0"/><text x="26" y="215" font-size="10" font-weight="400" fill="#42654C" letter-spacing="1">PRIVATE / PRODUCTION</text><text x="814" y="215" font-size="11" font-weight="700" fill="#15803D" >PRIVADO</text><path d="M650 57h32l15 -10h66l15 10h110" stroke="#A4CDB0" fill="none"/><circle cx="718" cy="47" r="3" fill="#15803D"/><path d="M650 87h32l15 -10h66l15 10h110" stroke="#A4CDB0" fill="none"/><circle cx="751" cy="77" r="3" fill="#15803D"/><path d="M650 117h32l15 -10h66l15 10h110" stroke="#A4CDB0" fill="none"/><circle cx="784" cy="107" r="3" fill="#15803D"/><path d="M650 147h32l15 -10h66l15 10h110" stroke="#A4CDB0" fill="none"/><circle cx="817" cy="137" r="3" fill="#15803D"/><text x="650" y="182" font-size="11" font-weight="400" fill="#42654C" >PRODUCTION / PRIVATE SOURCE</text><circle class="motion" r="4" fill="#15803D"><animateMotion path="M650 57h32l15 -10h66l15 10h110" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="1" y="1" width="958" height="238" rx="14" fill="none" stroke="#A4CDB0"/>
+</svg>

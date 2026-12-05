@@ -10,141 +10,91 @@
 
 </div>
 
----
-
-## `$ whoami`
-
-Soy **Dylan Ospina**, desarrollador Full Stack de Colombia. Mi stack principal incluye Python, Django, FastAPI y Node.js.
-
-Aquí encontrarás proyectos, trabajo en producción y lo que estoy construyendo con IA.
-
-## `$ ls projects/`
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Nos fuimos de finca</h3>
-      <img src="https://img.shields.io/badge/estado-en_producción-15803D?style=flat-square" alt="En producción">
-      <p>Proyecto privado en producción.</p>
-      <p><code>Código fuente no público</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>MrRobot</h3>
-      <img src="https://img.shields.io/badge/estado-en_construcción-D97706?style=flat-square" alt="En construcción">
-      <p>Pentesting con IA y un sistema RAG, actualmente en desarrollo.</p>
-      <p><a href="https://github.com/SrDylanCol/MrRobot">Explorar repositorio →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Jobdevs</h3>
-      <p><code>projects/jobdevs</code></p>
-      <p><a href="https://github.com/SrDylanCol/Jobdevs">Explorar repositorio →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>PPTMaps</h3>
-      <p><code>projects/pptmaps</code></p>
-      <p><a href="https://github.com/SrDylanCol/PPTMaps">Explorar repositorio →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>RestoOs</h3>
-      <p><code>projects/restoos</code></p>
-      <p><a href="https://github.com/SrDylanCol/RestoOs">Explorar repositorio →</a></p>
-    </td>
-  </tr>
-</table>
-
----
-
-## `$ cat profile.conf`
+<p align="center"><strong>Dylan Ospina · Full Stack Developer · Colombia</strong><br>
+Proyectos en producción, desarrollo web y experimentación con IA.</p>
 
 <p align="center">
-  <img src="assets/whoami.svg" width="960" alt="Panel de perfil de Dylan Ospina, desarrollador Full Stack de Colombia">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/projects-dark.svg">
+    <img src="assets/panels-v1/projects-light.svg" width="960" alt="Proyectos: producción, experimentación y código">
+  </picture>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/panels-v1/finca-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/panels-v1/finca-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/finca-dark.svg">
+    <img src="assets/panels-v1/finca-light.svg" width="960" alt="Nos fuimos de finca: proyecto privado en producción. Código fuente no público.">
+  </picture>
+</p>
 
-## `$ cat tech-stack.yaml`
+<p align="center">
+  <a href="https://github.com/SrDylanCol/MrRobot">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/mrrobot-dark.svg">
+    <img src="assets/panels-v1/mrrobot-light.svg" width="400" alt="MrRobot: Pentesting con IA y sistema RAG en construcción.">
+  </picture>
+  </a>
+  <a href="https://github.com/SrDylanCol/Jobdevs">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/jobdevs-dark.svg">
+    <img src="assets/panels-v1/jobdevs-light.svg" width="400" alt="Jobdevs: Explorar repositorio en GitHub.">
+  </picture>
+  </a>
+</p>
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th colspan="2" align="left"><code>stack: fullstack · tools: linux</code></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>Backend</h3>
-        <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs" alt="Python, Django, FastAPI y Node.js">
-        <p><sub>Python · Django · FastAPI · Node.js</sub></p>
-      </td>
-      <td width="50%" valign="top">
-        <h3>Frontend</h3>
-        <img src="https://skillicons.dev/icons?i=js,html,css,react" alt="JavaScript, HTML, CSS y React">
-        <p><sub>JavaScript · HTML · CSS · React</sub></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>Bases de datos</h3>
-        <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL y MySQL">
-        <p><sub>PostgreSQL · MySQL</sub></p>
-      </td>
-      <td width="50%" valign="top">
-        <h3>Herramientas e infraestructura</h3>
-        <img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,bash" alt="Docker, Linux, Git, GitHub Actions y Bash">
-        <p><sub>Docker · Linux · Git · GitHub Actions · Bash</sub></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<p align="center">
+  <a href="https://github.com/SrDylanCol/PPTMaps">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/pptmaps-dark.svg">
+    <img src="assets/panels-v1/pptmaps-light.svg" width="400" alt="PPTMaps: Explorar repositorio en GitHub.">
+  </picture>
+  </a>
+  <a href="https://github.com/SrDylanCol/RestoOs">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/restoos-dark.svg">
+    <img src="assets/panels-v1/restoos-light.svg" width="400" alt="RestoOs: Explorar repositorio en GitHub.">
+  </picture>
+  </a>
+</p>
 
----
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/panels-v1/stack-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/panels-v1/stack-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/stack-dark.svg">
+    <img src="assets/panels-v1/stack-light.svg" width="960" alt="Stack: Python, Django, FastAPI, Node.js, JavaScript, React, HTML, CSS, PostgreSQL, MySQL, Docker, Linux, Bash, Git y GitHub Actions.">
+  </picture>
+</p>
 
-## `$ kubectl get signals --all-namespaces`
+<details>
+<summary>Ver radares de habilidades y lenguajes</summary>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
-    <img src="assets/radar-light.svg" width="390" alt="Radar de habilidades basado en autoevaluación, escala de 0 a 100">
+    <img src="assets/radar-light.svg" width="390" alt="Habilidades: autoevaluación de 0 a 100, no certificación.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
-    <img src="assets/radar-langs-light.svg" width="370" alt="Radar de lenguajes generado a partir de los datos de GitHub">
+    <img src="assets/radar-langs-light.svg" width="370" alt="Lenguajes: distribución relativa de bytes, no medida de dominio.">
+  </picture>
+</p>
+
+Habilidades: autoevaluación. Lenguajes: datos de GitHub con compresión de escala, no porcentajes del total ni nivel de dominio.
+
+</details>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panels-v1/contact-dark.svg">
+    <img src="assets/panels-v1/contact-light.svg" width="960" alt="Contacto de Dylan Ospina: GitHub, Discord y correo electrónico. Colombia, UTC-5.">
   </picture>
 </p>
 
 <p align="center">
-  <sub>Habilidades: autoevaluación de 0 a 100, no certificación.<br>
-  Lenguajes: distribución relativa de bytes con compresión de escala; no mide dominio ni representa porcentajes del total.</sub>
+  <a href="https://github.com/MrDylanDev">GitHub</a> ·
+  <a href="https://discord.com/users/851277199842476042">Discord</a> ·
+  <a href="mailto:dylanandresospina01@gmail.com">Email</a>
 </p>
-
----
-
-## `$ connect --socials`
-
-<div align="center">
-
-<a href="https://github.com/MrDylanDev">
-  <img src="https://img.shields.io/badge/GitHub-00C853?style=for-the-badge&logo=github&logoColor=1a1a22" alt="GitHub">
-</a>&nbsp;&nbsp;
-<a href="https://discord.com/users/851277199842476042">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-</a>&nbsp;&nbsp;
-<a href="mailto:dylanandresospina01@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-</div>
-
-<br>
-<br>
-
-<div align="center">
-<sub>Hecho con mucho café desde Colombia · @MrDylanDev</sub>
-</div>
