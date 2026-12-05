@@ -20,30 +20,109 @@ Aquí encontrarás proyectos, trabajo en producción y lo que estoy construyendo
 
 ## `$ ls projects/`
 
-### Nos fuimos de finca · En producción
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌿 Nos fuimos de finca</h3>
+      <img src="https://img.shields.io/badge/estado-en_producción-15803D?style=flat-square" alt="En producción">
+      <p>Proyecto privado en producción.</p>
+      <p><code>🔒 Código fuente no público</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 MrRobot</h3>
+      <img src="https://img.shields.io/badge/estado-en_construcción-D97706?style=flat-square" alt="En construcción">
+      <p>Pentesting con IA y un sistema RAG, actualmente en desarrollo.</p>
+      <p><a href="https://github.com/SrDylanCol/MrRobot">Explorar repositorio →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌨️ Jobdevs</h3>
+      <p><code>projects/jobdevs</code></p>
+      <p><a href="https://github.com/SrDylanCol/Jobdevs">Explorar repositorio →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗺️ PPTMaps</h3>
+      <p><code>projects/pptmaps</code></p>
+      <p><a href="https://github.com/SrDylanCol/PPTMaps">Explorar repositorio →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🍽️ RestoOs</h3>
+      <p><code>projects/restoos</code></p>
+      <p><a href="https://github.com/SrDylanCol/RestoOs">Explorar repositorio →</a></p>
+    </td>
+  </tr>
+</table>
 
-Proyecto privado en producción. Código fuente no público.
+---
 
-### [MrRobot](https://github.com/SrDylanCol/MrRobot) · En construcción
+## `$ cat profile.conf`
 
-Proyecto de pentesting con IA y un sistema RAG, actualmente en desarrollo.
-
-### Más proyectos
-
-- [Jobdevs](https://github.com/SrDylanCol/Jobdevs)
-- [PPTMaps](https://github.com/SrDylanCol/PPTMaps)
-- [RestoOs](https://github.com/SrDylanCol/RestoOs)
+<p align="center">
+  <img src="assets/whoami.svg" width="960" alt="Panel de perfil de Dylan Ospina, desarrollador Full Stack de Colombia">
+</p>
 
 ---
 
 ## `$ cat tech-stack.yaml`
 
-| Área | Tecnologías |
-| --- | --- |
-| Backend | Python · Django · FastAPI · Node.js |
-| Frontend | JavaScript · HTML · CSS · React |
-| Bases de datos | PostgreSQL · MySQL |
-| Herramientas e infraestructura | Docker · Linux · Git · GitHub Actions · Bash |
+<table width="100%">
+  <thead>
+    <tr>
+      <th colspan="2" align="left"><code>stack: fullstack · tools: linux</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>⚙️ Backend</h3>
+        <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs" alt="Python, Django, FastAPI y Node.js">
+        <p><sub>Python · Django · FastAPI · Node.js</sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>◈ Frontend</h3>
+        <img src="https://skillicons.dev/icons?i=js,html,css,react" alt="JavaScript, HTML, CSS y React">
+        <p><sub>JavaScript · HTML · CSS · React</sub></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>▣ Bases de datos</h3>
+        <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL y MySQL">
+        <p><sub>PostgreSQL · MySQL</sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>☁ Herramientas e infraestructura</h3>
+        <img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,bash" alt="Docker, Linux, Git, GitHub Actions y Bash">
+        <p><sub>Docker · Linux · Git · GitHub Actions · Bash</sub></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## `$ kubectl get signals --all-namespaces`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
+    <img src="assets/radar-light.svg" width="390" alt="Radar de habilidades basado en autoevaluación, escala de 0 a 100">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
+    <img src="assets/radar-langs-light.svg" width="370" alt="Radar de lenguajes generado a partir de los datos de GitHub">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Habilidades: autoevaluación de 0 a 100, no certificación.<br>
+  Lenguajes: distribución relativa de bytes con compresión de escala; no mide dominio ni representa porcentajes del total.</sub>
+</p>
 
 ---
 
