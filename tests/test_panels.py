@@ -33,7 +33,7 @@ class PanelTests(unittest.TestCase):
                     self.links.append(attrs["href"])
                 if tag in ("img", "source"):
                     path = attrs.get("src", attrs.get("srcset"))
-                    if not path or not (ROOT / path).is_file():
+                    if not path or (not path.startswith("https://") and not (ROOT / path).is_file()):
                         raise AssertionError(f"Missing image: {path}")
                     if tag == "img" and not attrs.get("alt"):
                         raise AssertionError("Missing image alt text")
@@ -46,11 +46,15 @@ class PanelTests(unittest.TestCase):
         parser = Images()
         parser.feed(readme)
         self.assertFalse(parser.stack)
+        self.assertIn("https://github.com/SrDylanCol", parser.links)
         for name in ("Jobdevs", "PPTMaps", "RestoOs"):
             self.assertIn(f"https://github.com/SrDylanCol/{name}", parser.links)
         self.assertIn("assets/banner-dark.v10.svg", readme)
-        self.assertIn("finca-mobile-dark.svg", readme)
-        self.assertIn("stack-mobile-dark.svg", readme)
+        self.assertIn("assets/banner-light.v10.svg", readme)
+        self.assertNotIn("MrDylanDev", readme)
+        self.assertFalse(any(0x1F000 <= ord(c) <= 0x1FAFF
+                             or 0x2600 <= ord(c) <= 0x27BF
+                             for c in readme))
 
     def test_cli_generates_assets_in_selected_directory(self):
         with tempfile.TemporaryDirectory(prefix="profile-cli-") as tmp:
