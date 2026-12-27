@@ -51,9 +51,9 @@ class PanelTests(unittest.TestCase):
         self.assertIn("https://github.com/SrDylanCol", parser.links)
         for name in ("Jobdevs", "PPTMaps", "RestoOs"):
             self.assertIn(f"https://github.com/SrDylanCol/{name}", parser.links)
-        self.assertIn("assets/banner.v13.svg", readme)
+        self.assertIn("assets/banner.v14.svg", readme)
         self.assertNotIn("MrDylanDev", readme)
-        banner = (ROOT / "assets/banner.v13.svg").read_text(encoding="utf-8")
+        banner = (ROOT / "assets/banner.v14.svg").read_text(encoding="utf-8")
         ET.fromstring(banner)
         self.assertIn("SrDylanCol", banner)
         for line in ("React · JavaScript · HTML · CSS",
@@ -64,6 +64,13 @@ class PanelTests(unittest.TestCase):
                       'fill="#EFE6D2"', banner)
         self.assertIn('<rect x="35" y="88" width="418" height="622" rx="6" '
                       'fill="#14120E"', banner)
+        # The GNU head licence requires attribution to travel with the image.
+        for credit in ("Aurélio A. Heckert", "CC BY-SA 2.0"):
+            self.assertIn(credit, banner)
+        description = ET.fromstring(banner).find("s:desc", NS).text
+        for figure in ("Tux", "GNU", "Docker", "Python", "Rust", "PostgreSQL",
+                       "Kubernetes"):
+            self.assertIn(figure, description)
         # Profile lines must stay readable once GitHub scales the banner down.
         sizes = [int(n) for n in re.findall(
             r'font-size="(\d+)"><tspan', banner)]
