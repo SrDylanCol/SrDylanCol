@@ -2,6 +2,7 @@
 
 import importlib.util
 from pathlib import Path
+import re
 import tempfile
 import subprocess
 import sys
@@ -45,13 +46,21 @@ class PanelTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         parser = Images()
         parser.feed(readme)
+        parser.links += re.findall(r"\]\(([^)\s]+)\)", readme)
         self.assertFalse(parser.stack)
         self.assertIn("https://github.com/SrDylanCol", parser.links)
         for name in ("Jobdevs", "PPTMaps", "RestoOs"):
             self.assertIn(f"https://github.com/SrDylanCol/{name}", parser.links)
-        self.assertIn("assets/banner-dark.v10.svg", readme)
-        self.assertIn("assets/banner-light.v10.svg", readme)
+        self.assertIn("assets/banner.v11.svg", readme)
         self.assertNotIn("MrDylanDev", readme)
+        banner = (ROOT / "assets/banner.v11.svg").read_text(encoding="utf-8")
+        ET.fromstring(banner)
+        self.assertIn("SrDylanCol", banner)
+        for line in ("React · JavaScript · HTML · CSS",
+                     "Available for Full Stack roles"):
+            self.assertIn(line, banner)
+        for removed in ("MrDylanDev", "learning:", "contact:", "#00FF41"):
+            self.assertNotIn(removed, banner)
         self.assertFalse(any(0x1F000 <= ord(c) <= 0x1FAFF
                              or 0x2600 <= ord(c) <= 0x27BF
                              for c in readme))
