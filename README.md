@@ -23,8 +23,6 @@
 
 ## Contacto
 
-<p align="center">Disponible para roles Full Stack y proyectos web a medida.</p>
-
 <p align="center">
   <a href="mailto:srdylanospina@outlook.com"><img src="assets/cards-v1/email.svg" width="150" alt="Enviar un correo a Dylan Ospina"></a>
   <a href="https://discord.com/users/851277199842476042"><img src="assets/cards-v1/discord.svg" width="150" alt="Perfil de Discord de Dylan Ospina"></a>
