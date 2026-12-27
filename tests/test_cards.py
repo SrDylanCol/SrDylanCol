@@ -28,6 +28,12 @@ class CardTests(unittest.TestCase):
                 self.assertEqual(self.link_around(name),
                                  f"https://github.com/SrDylanCol/{repo}")
 
+    def test_project_cards_always_fit_in_one_row(self):
+        widths = [float(re.search(rf'cards-v1/{name}\.svg" width="([\d.]+)%"',
+                                  self.readme)[1]) for name in REPOS]
+        self.assertEqual(len(set(widths)), 1)
+        self.assertLess(sum(widths), 97)  # leaves room for the gaps on phones
+
     def test_contact_buttons_are_links(self):
         self.assertTrue(self.link_around("email").startswith("mailto:"))
         self.assertTrue(self.link_around("discord").startswith("https://discord.com/users/"))

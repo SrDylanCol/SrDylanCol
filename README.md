@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SrDylanCol/Jobdevs"><img src="assets/cards-v1/jobdevs.svg" width="276" alt="Jobdevs: conecta empresas con aprendices y egresados del SENA para publicar proyectos, recibir postulaciones y revisar entregas por hitos. Python, Django, PostgreSQL y Docker. Ver repositorio."></a>
-  <a href="https://github.com/SrDylanCol/PPTMaps"><img src="assets/cards-v1/pptmaps.svg" width="276" alt="PPTMaps: movilidad, clima y reportes ciudadanos de Medellín en un solo mapa. Python, FastAPI, React, PostGIS y Redis. Ver repositorio."></a>
-  <a href="https://github.com/SrDylanCol/RestoOs"><img src="assets/cards-v1/restoos.svg" width="276" alt="RestoOs: prototipo de escritorio para que restaurantes pequeños manejen mesas, cobros e inventario. C#, .NET 8, Windows Forms y SQL Server. Ver repositorio."></a>
+  <a href="https://github.com/SrDylanCol/Jobdevs"><img src="assets/cards-v1/jobdevs.svg" width="32%" alt="Jobdevs: conecta empresas con aprendices y egresados del SENA para publicar proyectos, recibir postulaciones y revisar entregas por hitos. Python, Django, PostgreSQL y Docker. Ver repositorio."></a>
+  <a href="https://github.com/SrDylanCol/PPTMaps"><img src="assets/cards-v1/pptmaps.svg" width="32%" alt="PPTMaps: movilidad, clima y reportes ciudadanos de Medellín en un solo mapa. Python, FastAPI, React, PostGIS y Redis. Ver repositorio."></a>
+  <a href="https://github.com/SrDylanCol/RestoOs"><img src="assets/cards-v1/restoos.svg" width="32%" alt="RestoOs: prototipo de escritorio para que restaurantes pequeños manejen mesas, cobros e inventario. C#, .NET 8, Windows Forms y SQL Server. Ver repositorio."></a>
 </p>
 
 ## Contacto
