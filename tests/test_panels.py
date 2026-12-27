@@ -51,19 +51,24 @@ class PanelTests(unittest.TestCase):
         self.assertIn("https://github.com/SrDylanCol", parser.links)
         for name in ("Jobdevs", "PPTMaps", "RestoOs"):
             self.assertIn(f"https://github.com/SrDylanCol/{name}", parser.links)
-        self.assertIn("assets/banner.v12.svg", readme)
+        self.assertIn("assets/banner.v13.svg", readme)
         self.assertNotIn("MrDylanDev", readme)
-        banner = (ROOT / "assets/banner.v12.svg").read_text(encoding="utf-8")
+        banner = (ROOT / "assets/banner.v13.svg").read_text(encoding="utf-8")
         ET.fromstring(banner)
         self.assertIn("SrDylanCol", banner)
         for line in ("React · JavaScript · HTML · CSS",
                      "Available for Full Stack roles"):
             self.assertIn(line, banner)
         # Bone terminal with a black portrait panel; bone dots keep it positive.
-        self.assertIn('<rect x="13" y="13" width="1154" height="584" rx="13" '
+        self.assertIn('<rect x="13" y="13" width="1154" height="734" rx="13" '
                       'fill="#EFE6D2"', banner)
-        self.assertIn('<rect x="35" y="88" width="418" height="472" rx="6" '
+        self.assertIn('<rect x="35" y="88" width="418" height="622" rx="6" '
                       'fill="#14120E"', banner)
+        # Profile lines must stay readable once GitHub scales the banner down.
+        sizes = [int(n) for n in re.findall(
+            r'font-size="(\d+)"><tspan', banner)]
+        self.assertEqual(len(sizes), 12)
+        self.assertGreaterEqual(min(sizes), 22)
         for removed in ("MrDylanDev", "learning:", "contact:", "#00FF41"):
             self.assertNotIn(removed, banner)
         self.assertFalse(any(0x1F000 <= ord(c) <= 0x1FAFF
