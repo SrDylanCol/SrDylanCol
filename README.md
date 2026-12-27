@@ -5,14 +5,15 @@
 </p>
 
 <p align="center">
-  <strong>Construyo aplicaciones web completas: backend, base de datos, interfaz y despliegue.</strong>
+  <em>“The goal of GNU was to give users freedom, not just to be popular.”</em><br>
+  <sub>Richard Stallman, <a href="https://www.gnu.org/gnu/thegnuproject.en.html">The GNU Project</a></sub>
 </p>
 
 ## Nos fuimos de finca
 
 El negocio alquilaba fincas vacacionales y gestionaba todo por WhatsApp, sin backend ni una web donde mostrar su oferta. Le construí su plataforma web, con backend propio y el catálogo de fincas en un solo lugar.
 
-<sub>En producción · Código privado</sub>
+<sub>En producción</sub>
 
 ## Otros proyectos
 
