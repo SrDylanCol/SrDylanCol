@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/SrDylanCol">
-    <img src="assets/banner.v11.svg" width="960" alt="Perfil de Dylan Ospina, desarrollador Full Stack en Colombia">
+    <img src="assets/banner.v12.svg" width="960" alt="Perfil de Dylan Ospina, desarrollador Full Stack en Colombia">
   </a>
 </p>
 
